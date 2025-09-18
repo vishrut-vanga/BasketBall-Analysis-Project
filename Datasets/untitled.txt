@@ -1,0 +1,20 @@
+OKC Project - AI Prompts to Help
+
+
+I have this line of code, how to edit it to function correctly?
+
+only_okc_games['count_in_window'] = only_okc_games[(only_okc_games['gamedate'] >= only_okc_games['Six_Days_Ago']) & (only_okc_games['gamedate'] <= only_okc_games['gamedate'])].count()
+
+
+
+
+
+new_df['gamedate'] = pd.to_datetime(new_df['gamedate'])
+new_df['one_day_ago'] = new_df['gamedate'] - pd.Timedelta(days=1)
+game_data['gamedate'] = pd.to_datetime(game_data['gamedate'])
+
+this is code I have. what I want to do is use the values of new_df['one_day_ago'] for each row and then for each value, filter out the games in the game_data['gamedate']. After I do that, I want to filter based on if a team from new_df['off_team'] is in the filtered data frame values 
+
+
+
+ChatGPT-4.0
